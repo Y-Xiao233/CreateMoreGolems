@@ -1,0 +1,10 @@
+{
+  "block.createmoregolems.hat": " Hat",
+  "block.createmoregolems.industrial_block": " Industrial Block",
+
+
+  "entity.createmoregolems.netherite_golem": "Netherite Golem",
+  "entity.createmoregolems.end_golem": "End Golem",
+  "entity.createmoregolems.beyond_golem": "Beyond Golem",
+  "entity.createmoregolems.creative_golem": "Creative Golem"
+}

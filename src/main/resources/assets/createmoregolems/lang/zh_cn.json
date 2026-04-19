@@ -1,0 +1,10 @@
+{
+  "block.createmoregolems.hat": "帽子",
+  "block.createmoregolems.industrial_block": "工业铁块",
+
+
+  "entity.createmoregolems.netherite_golem": "下界傀儡",
+  "entity.createmoregolems.end_golem": "末地傀儡",
+  "entity.createmoregolems.beyond_golem": "超越傀儡",
+  "entity.createmoregolems.creative_golem": "创造傀儡"
+}
